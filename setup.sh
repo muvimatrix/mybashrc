@@ -16,7 +16,7 @@ TMPFILE=$(mktemp)
 trap 'rm -f "$TMPFILE"' EXIT
 
 curl -fsSL \
-  https://raw.githubusercontent.com/muvimatrix/mybashrc/refs/heads/main/bashrc \
+  https://raw.githubusercontent.com/muvimatrix/mybashrc/main/bashrc \
   -o "$TMPFILE"
 
 # 4. Verifica sintassi
